@@ -1,0 +1,134 @@
+
+<html>
+<head>
+<title>Messaging App</title>
+
+<style>
+
+body
+{
+font-family:Arial;
+background:linear-gradient(135deg,#4facfe,#00f2fe);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.app
+{
+width:700px;
+height:auto;
+display:flex;
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px gray;
+}
+.app
+.contact{
+padding:10px;
+margin:5px;
+background:white;
+border-radius:5px;
+cursor:pointer;
+
+transition:0.3s; 
+}
+.contact{
+padding:10px;
+margin:5px 0;
+background:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+.contact:hover{
+background:#dfe9ff;
+transform:scale(1.05);
+}
+.chat
+{
+width:70%;
+padding:10px;
+}
+
+.chat-header
+{
+background:#2575fc;
+color:white;
+padding:10px;
+text-align:center;
+border-radius:5px;
+}
+
+.message
+{
+padding:8px;
+margin:5px;
+border-radius:10px;
+max-width:60%;
+}
+.chat-input{
+display:flex;
+padding:10px;
+background:#1a73e8;
+border-radius:10px;
+}
+
+.chat-input input{
+flex:1;
+padding:8px;
+border:none;
+border-radius:5px;
+}
+
+.sent
+{
+background:#2575fc;
+color:white;
+margin-left:auto;
+}
+
+.received
+{
+background:#e0e0e0;
+}
+</style>
+</head>
+<body>
+<div class="app">
+<div class="contacts">
+
+<h3>Contacts</h3>
+<div class="contact">
+<a href = "index mo.html">Mohini</a></div>
+<div class="contact">
+<a href = "index may.html">Mayuri</a></div>
+<div class="contact">
+<a href = "index vai.html">Vaibhavi </a></div>
+</div>
+
+
+<div class="chat">
+<div class="chat-header"> Friend 's Group </div>
+<div class="message received">Hello Everyone  </div>
+<div class="message sent">Hi !</div>
+<br>
+<div class="chat-header">Hey guys what are you doing ?</div>
+<div class="message received">nothing much just relaxing </div>
+<div class="message sent"> same here any plan for today</div>
+<br>
+<div class="chat-header">let's go to the cafe near  the college</div>
+<div class="message received">Meet at 5:00 p.m. </div>
+<div class="message sent">Okay </div>
+
+<div class="chat-input">
+<input type="text" placeholder="Type message">
+<button class="send">Send</button>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
